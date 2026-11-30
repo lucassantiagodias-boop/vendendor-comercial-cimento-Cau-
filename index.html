@@ -1,310 +1,999 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Carreiras Cimento Cauê | Vendedor(a) Comercial</title>
-  <meta name="description" content="Faça parte da equipe comercial da Cimento Cauê. Confira os requisitos, benefícios e envie seu currículo." />
-  
-  <!-- Fontes Google -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['Plus Jakarta Sans', 'sans-serif'],
-          },
-          colors: {
-            caue: {
-              navy: '#0F294A',
-              navyDark: '#091A30',
-              red: '#D9381E',
-              redHover: '#B82C16',
-              concrete: '#F4F5F7',
-              slate: '#334155'
-            }
-          }
-        }
-      }
-    }
-  </script>
-  <style>
-    .bg-grid-pattern {
-      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
-      background-size: 24px 24px;
-    }
-  </style>
-</head>
-<body class="bg-caue-concrete text-slate-800 antialiased selection:bg-caue-red selection:text-white">
-
-  <!-- Cabeçalho Fixo -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <!-- Logotipo Estilizado -->
-      <a href="#" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-lg bg-caue-navy flex items-center justify-center relative overflow-hidden shadow-sm">
-          <div class="w-4 h-4 bg-caue-red rotate-45 transform translate-x-1"></div>
-          <div class="w-3 h-6 bg-white/90 -skew-x-12 -ml-1"></div>
-        </div>
-        <div class="flex flex-col">
-          <span class="font-display font-extrabold text-xl tracking-tight text-caue-navy leading-none">
-            CIMENTO <span class="text-caue-red">CAUÊ</span>
-          </span>
-          <span class="text-[11px] font-semibold uppercase tracking-widest text-slate-500 mt-1">
-            Portal de Carreiras
-          </span>
-        </div>
-      </a>
-
-      <!-- Navegação Desktop -->
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
-        <a href="#atribuicoes" class="hover:text-caue-navy transition-colors">A Vaga</a>
-        <a href="#requisitos" class="hover:text-caue-navy transition-colors">Requisitos</a>
-        <a href="#beneficios" class="hover:text-caue-navy transition-colors">Benefícios</a>
-        <a href="#candidatura" class="bg-caue-red hover:bg-caue-redHover text-white font-semibold px-5 py-2.5 rounded-lg transition-all shadow-sm">
-          Candidatar-se
-        </a>
-      </nav>
-
-      <!-- Botão Menu Mobile -->
-      <button id="mobile-menu-btn" aria-label="Abrir menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-        </svg>
-      </button>
-    </div>
-
-    <!-- Menu Mobile -->
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-5 space-y-3">
-      <a href="#atribuicoes" class="block py-2 text-sm font-medium text-slate-700 hover:text-caue-red">A Vaga</a>
-      <a href="#requisitos" class="block py-2 text-sm font-medium text-slate-700 hover:text-caue-red">Requisitos</a>
-      <a href="#beneficios" class="block py-2 text-sm font-medium text-slate-700 hover:text-caue-red">Benefícios</a>
-      <a href="#candidatura" class="block text-center bg-caue-red text-white font-semibold py-2.5 rounded-lg text-sm">
-        Candidatar-se Agora
-      </a>
-    </div>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="relative bg-caue-navy bg-grid-pattern text-white py-16 lg:py-24 overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-br from-caue-navyDark/90 via-caue-navy/85 to-caue-navy/95"></div>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carreiras | Cimento Cauê - Grupo InterCement</title>
+    <meta name="description" content="Construa seu futuro com a solidez da Cimento Cauê. Confira nossas vagas abertas nas áreas de Produção, Engenharia, Logística, Manutenção e Administrativo.">
     
-    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-10 items-center">
-        <!-- Texto Principal -->
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-caue-red/20 border border-caue-red/40 text-red-200 text-xs font-semibold uppercase tracking-wider">
-            <span class="w-2 h-2 rounded-full bg-caue-red animate-pulse"></span>
-            Contratação Imediata • Efetivo CLT
-          </div>
-          
-          <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-tight">
-            Vendedor(a) Comercial <br class="hidden sm:inline" />
-            <span class="text-slate-300 font-bold text-2xl sm:text-3xl lg:text-4xl">Construção Civil & Varejo</span>
-          </h1>
-          
-          <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
-            Construa uma carreira sólida em uma das marcas mais tradicionais e respeitadas do setor cimenteiro nacional. Buscamos profissionais movidos por metas, relacionamento consultivo e presença em campo.
-          </p>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        caue: {
+                            dark: '#003366',
+                            darker: '#002244',
+                            cyan: '#0099CC',
+                            cyanHover: '#007AA3',
+                            concrete: '#F4F6F8',
+                            slate: '#475569'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-caue-concrete text-slate-800 font-sans antialiased selection:bg-caue-cyan selection:text-white">
 
-          <div class="flex flex-wrap gap-4 pt-2">
-            <a href="#candidatura" class="bg-caue-red hover:bg-caue-redHover text-white font-display font-bold px-7 py-3.5 rounded-xl transition-all shadow-lg shadow-caue-red/25 inline-flex items-center gap-2">
-              Enviar Currículo
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-              </svg>
-            </a>
-            <a href="#atribuicoes" class="bg-white/10 hover:bg-white/15 text-white font-semibold px-6 py-3.5 rounded-xl border border-white/15 transition-all">
-              Detalhes da Vaga
-            </a>
-          </div>
+    <!-- ================= CABEÇALHO / NAVBAR ================= -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo Estilizado -->
+                <a href="#" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-11 h-11 rounded-xl bg-caue-dark flex items-center justify-center shadow-md group-hover:bg-caue-cyan transition-colors duration-300 relative overflow-hidden">
+                        <!-- Ícone geométrico industrial (Bloco / Silo) -->
+                        <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                        </svg>
+                        <div class="absolute bottom-0 inset-x-0 h-1.5 bg-caue-cyan"></div>
+                    </div>
+                    <div class="flex flex-col">
+                        <div class="flex items-center gap-1.5">
+                            <span class="text-xl font-extrabold tracking-tight text-caue-dark">Cimento Cauê</span>
+                            <span class="hidden sm:inline-block px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-caue-concrete text-caue-cyan rounded-full border border-slate-200">Carreiras</span>
+                        </div>
+                        <span class="text-xs font-medium text-slate-500">Uma empresa <strong class="text-slate-700">InterCement</strong></span>
+                    </div>
+                </a>
+
+                <!-- Navegação Desktop -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#vagas" class="text-sm font-semibold text-slate-700 hover:text-caue-cyan transition-colors">Vagas Abertas</a>
+                    <a href="#sobre" class="text-sm font-semibold text-slate-700 hover:text-caue-cyan transition-colors">Sobre Nós</a>
+                    <a href="#beneficios" class="text-sm font-semibold text-slate-700 hover:text-caue-cyan transition-colors">Benefícios e Cultura</a>
+                    <button onclick="openModal()" class="px-5 py-2.5 rounded-xl bg-caue-dark hover:bg-caue-cyan text-white text-sm font-semibold shadow-sm hover:shadow transition-all duration-200 cursor-pointer">
+                        Banco de Talentos
+                    </button>
+                </nav>
+
+                <!-- Botão Menu Mobile -->
+                <div class="flex md:hidden">
+                    <button id="mobile-menu-btn" type="button" aria-label="Abrir menu" class="p-2.5 rounded-xl text-slate-700 hover:bg-caue-concrete focus:outline-none">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
         </div>
 
-        <!-- Card Resumo da Posição -->
-        <div class="lg:col-span-5">
-          <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl border border-slate-100">
-            <h2 class="font-display font-bold text-lg text-caue-navy border-b border-slate-100 pb-4 mb-5 flex items-center justify-between">
-              Resumo da Oportunidade
-              <span class="text-xs font-semibold bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded-md">Aberta</span>
-            </h2>
-            
-            <dl class="space-y-4 text-sm">
-              <div class="flex items-start justify-between gap-4">
-                <dt class="text-slate-500 font-medium">Área de Atuação</dt>
-                <dd class="font-semibold text-slate-900 text-right">Comercial / Vendas Externas</dd>
-              </div>
-              <div class="flex items-start justify-between gap-4">
-                <dt class="text-slate-500 font-medium">Regime de Contratação</dt>
-                <dd class="font-semibold text-slate-900 text-right">CLT + Remuneração Variável</dd>
-              </div>
-              <div class="flex items-start justify-between gap-4">
-                <dt class="text-slate-500 font-medium">Modelo de Trabalho</dt>
-                <dd class="font-semibold text-slate-900 text-right">Presencial / Rota Regional</dd>
-              </div>
-              <div class="flex items-start justify-between gap-4">
-                <dt class="text-slate-500 font-medium">Carteira de Clientes</dt>
-                <dd class="font-semibold text-slate-900 text-right">Lojas de Materiais & Construtoras</dd>
-              </div>
-              <div class="flex items-start justify-between gap-4">
-                <dt class="text-slate-500 font-medium">Jornada</dt>
-                <dd class="font-semibold text-slate-900 text-right">Segunda a Sexta (Comercial)</dd>
-              </div>
-            </dl>
-          </div>
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#vagas" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-caue-concrete hover:text-caue-cyan">Vagas Abertas</a>
+            <a href="#sobre" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-caue-concrete hover:text-caue-cyan">Sobre Nós</a>
+            <a href="#beneficios" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-caue-concrete hover:text-caue-cyan">Benefícios e Cultura</a>
+            <div class="pt-2">
+                <button onclick="openModal(); toggleMobileMenu();" class="w-full py-3 rounded-xl bg-caue-dark text-white font-semibold text-center shadow-sm">
+                    Candidatura Espontânea
+                </button>
+            </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </header>
 
-  <!-- Seção Atribuições -->
-  <section id="atribuicoes" class="py-16 lg:py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="max-w-2xl mb-12">
-      <span class="text-caue-red font-bold text-xs uppercase tracking-widest">Dia a Dia</span>
-      <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-caue-navy mt-1">
-        Principais Atribuições do Cargo
-      </h2>
-      <p class="text-slate-600 mt-3 text-sm sm:text-base">
-        Você será o elo estratégico entre a fábrica e os pontos de venda, garantindo abastecimento, giro de estoque e relacionamento de longo prazo.
-      </p>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-      <!-- Card 1 -->
-      <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-        <div class="w-11 h-11 rounded-xl bg-caue-navy/10 text-caue-navy flex items-center justify-center mb-4">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
-          </svg>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="relative bg-caue-dark text-white overflow-hidden">
+        <!-- Padrão Geométrico Industrial de Fundo -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+                <defs>
+                    <pattern id="industrial-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="1"/>
+                        <circle cx="20" cy="20" r="1.5" fill="#0099CC"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#industrial-grid)" />
+            </svg>
         </div>
-        <h3 class="font-display font-bold text-lg text-caue-navy mb-2">Prospecção & Expansão</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Mapear e abrir novos pontos de venda no varejo de materiais de construção, depósitos e construtoras regionais.
-        </p>
-      </div>
+        <!-- Gradiente de Profundidade -->
+        <div class="absolute inset-0 bg-gradient-to-br from-caue-darker/90 via-caue-dark/85 to-caue-cyan/30 pointer-events-none"></div>
 
-      <!-- Card 2 -->
-      <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-        <div class="w-11 h-11 rounded-xl bg-caue-red/10 text-caue-red flex items-center justify-center mb-4">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-          </svg>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm text-xs sm:text-sm font-medium text-cyan-200">
+                        <span class="w-2 h-2 rounded-full bg-caue-cyan animate-pulse"></span>
+                        Mais de 70 anos construindo o Brasil
+                    </div>
+                    
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Construa seu futuro com a solidez da <span class="text-caue-cyan">Cimento Cauê</span>
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
+                        Faça parte de uma das marcas mais tradicionais e inovadoras da construção civil brasileira. Buscamos profissionais apaixonados por segurança, sustentabilidade e excelência operacional.
+                    </p>
+                    
+                    <div class="pt-2 flex flex-col sm:flex-row gap-4">
+                        <a href="#vagas" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-caue-cyan hover:bg-caue-cyanHover text-white font-bold text-base shadow-lg shadow-caue-cyan/30 transition-all duration-200 transform hover:-translate-y-0.5">
+                            <span>Ver Vagas Disponíveis</span>
+                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </a>
+                        <a href="#beneficios" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-base backdrop-blur-sm transition-all duration-200">
+                            Conheça Nossa Cultura
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card de Indicadores Industriais -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl space-y-6">
+                        <div class="flex items-center justify-between border-b border-white/15 pb-4">
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-cyan-300 font-semibold">Presença Nacional</p>
+                                <h2 class="text-lg font-bold text-white">Força Operacional InterCement</h2>
+                            </div>
+                            <div class="w-10 h-10 rounded-xl bg-caue-cyan/20 flex items-center justify-center text-caue-cyan">
+                                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-caue-darker/60 p-4 rounded-xl border border-white/10">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-caue-cyan">100%</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">Compromisso com Segurança Zero Acidentes</div>
+                            </div>
+                            <div class="bg-caue-darker/60 p-4 rounded-xl border border-white/10">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-white">+15</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">Unidades Fabris e Centros de Distribuição</div>
+                            </div>
+                            <div class="bg-caue-darker/60 p-4 rounded-xl border border-white/10">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-white">Coprocessamento</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">Liderança em economia circular e baixo carbono</div>
+                            </div>
+                            <div class="bg-caue-darker/60 p-4 rounded-xl border border-white/10">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-caue-cyan">Carreira</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">Programas de desenvolvimento técnico e liderança</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <h3 class="font-display font-bold text-lg text-caue-navy mb-2">Negociação Comercial</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Conduzir propostas de volume, prazos, condições de pagamento e mix de produtos (CP II, CP III, CP IV e CP V).
-        </p>
-      </div>
+    </section>
 
-      <!-- Card 3 -->
-      <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-        <div class="w-11 h-11 rounded-xl bg-caue-navy/10 text-caue-navy flex items-center justify-center mb-4">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
-          </svg>
-        </div>
-        <h3 class="font-display font-bold text-lg text-caue-navy mb-2">Gestão de Metas</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Acompanhar indicadores de volume (toneladas), positivação de carteira, margem comercial e previsão de vendas no CRM.
-        </p>
-      </div>
-
-      <!-- Card 4 -->
-      <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-        <div class="w-11 h-11 rounded-xl bg-caue-red/10 text-caue-red flex items-center justify-center mb-4">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-          </svg>
-        </div>
-        <h3 class="font-display font-bold text-lg text-caue-navy mb-2">Pós-Venda & Merchandising</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Apoiar clientes na organização de estoque, ações de trade marketing no PDV e acompanhamento de entregas logísticas.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Requisitos e Benefícios -->
-  <section id="requisitos" class="bg-white border-y border-slate-200 py-16 lg:py-20">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16">
-      
-      <!-- Coluna Requisitos -->
-      <div>
-        <span class="text-caue-red font-bold text-xs uppercase tracking-widest">Perfil Buscado</span>
-        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-caue-navy mt-1 mb-6">
-          Requisitos e Qualificações
-        </h2>
+    <!-- ================= SEÇÃO DE VAGAS E FILTROS ================= -->
+    <main id="vagas" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
         
-        <ul class="space-y-4">
-          <li class="flex items-start gap-3.5">
-            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
-              </svg>
-            </div>
+        <!-- Cabeçalho da Seção -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
             <div>
-              <strong class="text-slate-900 block text-sm sm:text-base">Experiência Comercial B2B</strong>
-              <span class="text-slate-600 text-sm">Vivência comprovada em vendas externas, preferencialmente nos segmentos de cimento, argamassa, aço ou materiais de construção.</span>
+                <span class="text-xs font-bold uppercase tracking-widest text-caue-cyan">Oportunidades Abertas</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-caue-dark mt-1">Encontre sua próxima oportunidade</h2>
+                <p class="text-slate-600 mt-2 max-w-2xl text-sm sm:text-base">
+                    Filtre por área de atuação, unidade fabril ou pesquise por palavras-chave para encontrar a vaga ideal para o seu perfil profissional.
+                </p>
             </div>
-          </li>
+            <div class="inline-flex items-center gap-2 bg-white px-4 py-2.5 rounded-xl border border-slate-200 shadow-sm self-start md:self-auto">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                <span id="jobs-counter" class="text-sm font-bold text-caue-dark">8 vagas disponíveis</span>
+            </div>
+        </div>
 
-          <li class="flex items-start gap-3.5">
-            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
-              </svg>
-            </div>
-            <div>
-              <strong class="text-slate-900 block text-sm sm:text-base">CNH Categoria B Ativa</strong>
-              <span class="text-slate-600 text-sm">Habilitação regular e disponibilidade para deslocamentos e viagens na região de atuação.</span>
-            </div>
-          </li>
+        <!-- Painel de Filtros -->
+        <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-md border border-slate-200/80 mb-10">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+                <!-- Busca por Palavra-Chave -->
+                <div class="md:col-span-5">
+                    <label for="search-input" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Palavra-chave ou Cargo</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                            </svg>
+                        </div>
+                        <input type="text" id="search-input" placeholder="Ex: Operador, Engenheiro, Mecânico, Logística..." 
+                            class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 bg-caue-concrete/50 text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-caue-cyan focus:border-transparent transition">
+                    </div>
+                </div>
 
-          <li class="flex items-start gap-3.5">
-            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
-              </svg>
-            </div>
-            <div>
-              <strong class="text-slate-900 block text-sm sm:text-base">Formação Acadêmica</strong>
-              <span class="text-slate-600 text-sm">Ensino Médio completo (Superior em Administração, Gestão Comercial ou Engenharia será considerado diferencial).</span>
-            </div>
-          </li>
+                <!-- Filtro por Área -->
+                <div class="md:col-span-3">
+                    <label for="area-filter" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Área de Atuação</label>
+                    <select id="area-filter" class="w-full px-3.5 py-3 rounded-xl border border-slate-300 bg-caue-concrete/50 text-slate-800 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-caue-cyan focus:border-transparent transition cursor-pointer">
+                        <option value="all">Todas as Áreas</option>
+                        <option value="Produção/Fábrica">Produção / Fábrica</option>
+                        <option value="Manutenção">Manutenção Industrial</option>
+                        <option value="Logística">Logística e Expedição</option>
+                        <option value="Engenharia">Engenharia e Processos</option>
+                        <option value="Administrativo">Administrativo e Corporativo</option>
+                    </select>
+                </div>
 
-          <li class="flex items-start gap-3.5">
-            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
-              </svg>
+                <!-- Filtro por Localização -->
+                <div class="md:col-span-3">
+                    <label for="location-filter" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Unidade / Localização</label>
+                    <select id="location-filter" class="w-full px-3.5 py-3 rounded-xl border border-slate-300 bg-caue-concrete/50 text-slate-800 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-caue-cyan focus:border-transparent transition cursor-pointer">
+                        <option value="all">Todas as Localidades</option>
+                        <option value="Pedro Leopoldo - MG">Pedro Leopoldo - MG</option>
+                        <option value="Santana do Paraíso - MG">Santana do Paraíso - MG</option>
+                        <option value="Cezarina - GO">Cezarina - GO</option>
+                        <option value="Apiaí - SP">Apiaí - SP</option>
+                        <option value="São Paulo - SP">São Paulo - SP (Corporativo)</option>
+                    </select>
+                </div>
+
+                <!-- Botão Limpar Filtros -->
+                <div class="md:col-span-1 flex items-end">
+                    <button id="reset-filters-btn" type="button" title="Limpar filtros"
+                        class="w-full py-3 px-3 rounded-xl border border-slate-300 hover:border-caue-dark hover:bg-caue-concrete text-slate-600 hover:text-caue-dark font-semibold text-sm flex items-center justify-center gap-1 transition cursor-pointer">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                        </svg>
+                        <span class="md:hidden">Limpar Filtros</span>
+                    </button>
+                </div>
             </div>
-            <div>
-              <strong class="text-slate-900 block text-sm sm:text-base">Ferramentas Digitais</strong>
-              <span class="text-slate-600 text-sm">Facilidade com sistemas CRM, aplicativos de pedidos e Pacote Office (Excel básico/intermediário).</span>
+        </div>
+
+        <!-- Grid de Cards de Vagas -->
+        <div id="jobs-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Os cards serão renderizados dinamicamente via JavaScript -->
+        </div>
+
+        <!-- Estado Vazio (Nenhum resultado encontrado) -->
+        <div id="empty-state" class="hidden bg-white rounded-2xl p-12 text-center border border-slate-200 shadow-sm">
+            <div class="w-16 h-16 rounded-2xl bg-caue-concrete text-caue-dark mx-auto flex items-center justify-center mb-4">
+                <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
             </div>
-          </li>
-        </ul>
-      </div>
+            <h3 class="text-xl font-bold text-caue-dark">Nenhuma vaga encontrada com esses filtros</h3>
+            <p class="text-slate-500 mt-2 max-w-md mx-auto text-sm">
+                Tente ajustar os termos da pesquisa, selecionar outra unidade ou cadastre seu currículo em nosso Banco de Talentos.
+            </p>
+            <div class="mt-6 flex flex-wrap justify-center gap-3">
+                <button onclick="resetFilters()" class="px-5 py-2.5 rounded-xl bg-caue-concrete hover:bg-slate-200 text-caue-dark font-semibold text-sm transition cursor-pointer">
+                    Mostrar Todas as Vagas
+                </button>
+                <button onclick="openModal()" class="px-5 py-2.5 rounded-xl bg-caue-cyan hover:bg-caue-cyanHover text-white font-semibold text-sm transition cursor-pointer">
+                    Cadastrar no Banco de Talentos
+                </button>
+            </div>
+        </div>
+    </main>
 
-      <!-- Coluna Benefícios -->
-      <div id="beneficios">
-        <span class="text-caue-red font-bold text-xs uppercase tracking-widest">Pacote de Valor</span>
-        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-caue-navy mt-1 mb-6">
-          O que Oferecemos
-        </h2>
+    <!-- ================= SEÇÃO SOBRE NÓS ================= -->
+    <section id="sobre" class="bg-white border-y border-slate-200 py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-caue-cyan">Nossa História e Legado</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-caue-dark leading-tight">
+                        Tradição mineira com alcance e tecnologia global
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                        Fundada em Minas Gerais, a <strong>Cimento Cauê</strong> é sinônimo de confiança, qualidade e resistência nas obras de milhões de brasileiros. Integrante do grupo <strong>InterCement</strong>, uma das maiores produtoras de cimento do mundo, unimos décadas de experiência industrial com investimentos contínuos em inovação, descarbonização e desenvolvimento humano.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                        Nossas fábricas em <strong>Pedro Leopoldo (MG)</strong>, <strong>Santana do Paraíso (MG)</strong>, <strong>Cezarina (GO)</strong> e demais unidades operam com rigorosos padrões internacionais de automação, segurança do trabalho e respeito às comunidades locais.
+                    </p>
+                    
+                    <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-100">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-caue-dark">+70</div>
+                            <div class="text-xs text-slate-500 font-medium mt-0.5">Anos de história no mercado</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-caue-cyan">ISO</div>
+                            <div class="text-xs text-slate-500 font-medium mt-0.5">Certificações 9001, 14001 e 45001</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-caue-dark">ESG</div>
+                            <div class="text-xs text-slate-500 font-medium mt-0.5">Metas ambiciosas até 2030</div>
+                        </div>
+                    </div>
+                </div>
 
-        <div class="grid sm:grid-cols-2 gap-4">
-          <div class="p-4 rounded-xl bg-caue-concrete border border-slate-200/70">
-            <h3 class="font-display font-bold text-caue-navy text-sm">Remuneração Competitiva</h3>
-            <p class="text-xs text-slate-600 mt-1">Salário fixo compatível com o mercado + comissionamento atrativo por metas atingidas.</p>
-          </div>
+                <!-- Ilustração Vetorial / Painel Visual Institucional -->
+                <div class="lg:col-span-6">
+                    <div class="rounded-2xl bg-gradient-to-br from-caue-dark to-caue-darker p-8 text-white shadow-xl relative overflow-hidden">
+                        <div class="absolute -right-10 -bottom-10 w-56 h-56 rounded-full bg-caue-cyan/20 blur-2xl pointer-events-none"></div>
+                        <div class="relative z-10 space-y-6">
+                            <div class="w-12 h-12 rounded-xl bg-caue-cyan flex items-center justify-center shadow-lg">
+                                <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold">Nosso Jeito de Ser e Fazer</h3>
+                            <ul class="space-y-4 text-sm sm:text-base text-slate-200">
+                                <li class="flex items-start gap-3">
+                                    <span class="mt-1 w-5 h-5 rounded-full bg-caue-cyan/30 text-caue-cyan flex items-center justify-center shrink-0 font-bold text-xs">✓</span>
+                                    <span><strong>Segurança em Primeiro Lugar:</strong> Nenhuma meta de produção ou resultado financeiro se sobrepõe à vida e integridade física das pessoas.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="mt-1 w-5 h-5 rounded-full bg-caue-cyan/30 text-caue-cyan flex items-center justify-center shrink-0 font-bold text-xs">✓</span>
+                                    <span><strong>Diversidade e Inclusão:</strong> Valorizamos talentos de todas as origens, gêneros, gerações e pessoas com deficiência (PcD).</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="mt-1 w-5 h-5 rounded-full bg-caue-cyan/30 text-caue-cyan flex items-center justify-center shrink-0 font-bold text-xs">✓</span>
+                                    <span><strong>Inovação Industrial:</strong> Uso intensivo de telemetria, manutenção preditiva e combustíveis alternativos nos fornos de clínquer.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-          <div class="p-4 rounded-xl bg-caue-concrete border border-slate-200/70">
-            <h3 class="font-display font-bold text-caue-navy text-sm">Mobilidade Corporativa</h3>
-            <p class="text-xs text-slate-6
+    <!-- ================= SEÇÃO POR QUE TRABALHAR CONOSCO / BENEFÍCIOS ================= -->
+    <section id="beneficios" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+            <span class="text-xs font-bold uppercase tracking-widest text-caue-cyan">Proposta de Valor ao Colaborador</span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-caue-dark mt-2">Por que trabalhar na Cimento Cauê?</h2>
+            <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                Oferecemos um pacote completo de benefícios pensado para cuidar da sua saúde, bem-estar financeiro, família e evolução profissional.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Card 1: Cultura de Segurança -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 rounded-xl bg-caue-dark/10 text-caue-dark flex items-center justify-center mb-5">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-caue-dark">Cultura de Segurança</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                    Programas contínuos de prevenção, EPIs de última geração, diálogos diários de segurança (DDS) e direito de recusa garantido a todos.
+                </p>
+            </div>
+
+            <!-- Card 2: Saúde e Bem-Estar -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 rounded-xl bg-caue-cyan/15 text-caue-cyan flex items-center justify-center mb-5">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-caue-dark">Plano de Saúde e Odontológico</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                    Assistência médica e odontológica abrangente para o colaborador e dependentes, além de programa de apoio psicológico e nutricional.
+                </p>
+            </div>
+
+            <!-- Card 3: PLR e Remuneração -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 rounded-xl bg-caue-dark/10 text-caue-dark flex items-center justify-center mb-5">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-caue-dark">PLR e Previdência Privada</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                    Participação nos Lucros e Resultados atrelada a metas claras de segurança e desempenho, além de plano de previdência complementar com contrapartida da empresa.
+                </p>
+            </div>
+
+            <!-- Card 4: Alimentação e Transporte -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 rounded-xl bg-caue-cyan/15 text-caue-cyan flex items-center justify-center mb-5">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-caue-dark">Vale-Alimentação e Refeitório</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                    Vale-alimentação mensal competitivo, refeitórios estruturados nas unidades fabris e transporte fretado ou vale-transporte.
+                </p>
+            </div>
+
+            <!-- Card 5: Sustentabilidade -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 rounded-xl bg-emerald-600/15 text-emerald-700 flex items-center justify-center mb-5">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-caue-dark">Sustentabilidade e Meio Ambiente</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                    Trabalhe em uma empresa pioneira na redução de emissões de CO₂, recuperação ambiental de áreas mineradas e coprocessamento de resíduos.
+                </p>
+            </div>
+
+            <!-- Card 6: Desenvolvimento -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 rounded-xl bg-caue-dark/10 text-caue-dark flex items-center justify-center mb-5">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-caue-dark">Academia InterCement</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                    Trilhas de aprendizagem técnica, bolsas de estudo, programas de estágio, trainee e incentivo à mobilidade interna entre unidades.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CALL TO ACTION BANCO DE TALENTOS ================= -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+        <div class="rounded-3xl bg-caue-dark p-8 sm:p-12 text-white flex flex-col lg:flex-row items-center justify-between gap-8 shadow-xl relative overflow-hidden">
+            <div class="absolute right-0 top-0 w-72 h-72 bg-caue-cyan/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="space-y-3 relative z-10 text-center lg:text-left">
+                <h2 class="text-2xl sm:text-3xl font-extrabold">Não encontrou a vaga ideal no momento?</h2>
+                <p class="text-slate-300 max-w-2xl text-sm sm:text-base">
+                    Cadastre seu currículo em nosso Banco de Talentos. Nossa equipe de Atração e Seleção consulta constantemente nossa base para novas oportunidades em todo o Brasil.
+                </p>
+            </div>
+            <div class="relative z-10 shrink-0">
+                <button onclick="openModal()" class="px-8 py-4 rounded-xl bg-caue-cyan hover:bg-caue-cyanHover text-white font-bold text-base shadow-lg transition-all cursor-pointer">
+                    Cadastrar Currículo Agora
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= RODAPÉ ================= -->
+    <footer class="bg-caue-darker text-slate-300 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+                <!-- Coluna Marca -->
+                <div class="md:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-caue-cyan flex items-center justify-center text-white font-bold">
+                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                            </svg>
+                        </div>
+                        <span class="text-lg font-extrabold text-white">Cimento Cauê - Carreiras</span>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+                        Construindo relações sólidas e duradouras. Uma marca do Grupo InterCement comprometida com o desenvolvimento sustentável da construção civil.
+                    </p>
+                </div>
+
+                <!-- Coluna Navegação -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Navegação</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#vagas" class="hover:text-caue-cyan transition-colors">Vagas Disponíveis</a></li>
+                        <li><a href="#sobre" class="hover:text-caue-cyan transition-colors">Sobre a Cimento Cauê</a></li>
+                        <li><a href="#beneficios" class="hover:text-caue-cyan transition-colors">Benefícios e Cultura</a></li>
+                        <li><button onclick="openModal()" class="hover:text-caue-cyan transition-colors cursor-pointer">Banco de Talentos</button></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna Unidades -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Principais Unidades</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li>Pedro Leopoldo - MG</li>
+                        <li>Santana do Paraíso - MG</li>
+                        <li>Cezarina - GO</li>
+                        <li>Apiaí - SP / São Paulo - SP</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Aviso de Portfólio / GitHub Pages -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                <p>&copy; 2026 Cimento Cauê (Grupo InterCement). Todos os direitos reservados.</p>
+                <div class="px-4 py-2 rounded-xl bg-white/5 border border-white/10 text-center sm:text-right">
+                    <span class="text-cyan-300 font-semibold">Aviso:</span> Portal de demonstração/portfólio front-end pronto para hospedagem estática no <strong>GitHub Pages</strong>.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= MODAL DE CANDIDATURA ================= -->
+    <div id="application-modal" class="fixed inset-0 z-50 hidden overflow-y-auto" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+        <!-- Backdrop -->
+        <div class="fixed inset-0 bg-slate-900/75 backdrop-blur-sm transition-opacity" onclick="closeModal()"></div>
+
+        <div class="flex min-h-full items-center justify-center p-4 text-center sm:p-6">
+            <div class="relative transform overflow-hidden rounded-2xl bg-white text-left shadow-2xl transition-all w-full max-w-xl border border-slate-200">
+                
+                <!-- Cabeçalho do Modal -->
+                <div class="bg-caue-dark px-6 py-5 flex items-center justify-between text-white">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-cyan-300">Processo Seletivo</span>
+                        <h3 id="modal-title" class="text-lg sm:text-xl font-bold mt-0.5">Candidatura Online</h3>
+                    </div>
+                    <button type="button" onclick="closeModal()" aria-label="Fechar janela" class="p-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition cursor-pointer">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Formulário de Candidatura -->
+                <form id="application-form" class="p-6 sm:p-8 space-y-5">
+                    <!-- Vaga Selecionada -->
+                    <div>
+                        <label for="job-select" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Vaga de Interesse *</label>
+                        <select id="job-select" required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-caue-concrete text-caue-dark font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-caue-cyan">
+                            <!-- Preenchido via JS -->
+                        </select>
+                    </div>
+
+                    <!-- Nome Completo -->
+                    <div>
+                        <label for="candidate-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Nome Completo *</label>
+                        <input type="text" id="candidate-name" required placeholder="Digite seu nome completo"
+                            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-caue-cyan">
+                    </div>
+
+                    <!-- E-mail e Telefone -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="candidate-email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">E-mail *</label>
+                            <input type="email" id="candidate-email" required placeholder="seu.email@exemplo.com"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-caue-cyan">
+                        </div>
+                        <div>
+                            <label for="candidate-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Telefone / WhatsApp *</label>
+                            <input type="tel" id="candidate-phone" required placeholder="(31) 99999-9999"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-caue-cyan">
+                        </div>
+                    </div>
+
+                    <!-- LinkedIn -->
+                    <div>
+                        <label for="candidate-linkedin" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Perfil LinkedIn (Opcional)</label>
+                        <input type="url" id="candidate-linkedin" placeholder="https://linkedin.com/in/seuperfil"
+                            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-caue-cyan">
+                    </div>
+
+                    <!-- Simulação de Upload de Currículo -->
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Currículo (PDF ou DOCX) *</label>
+                        <label for="resume-upload" id="upload-dropzone" class="flex flex-col items-center justify-center w-full p-5 border-2 border-dashed border-slate-300 rounded-xl bg-caue-concrete/60 hover:bg-caue-concrete hover:border-caue-cyan transition cursor-pointer">
+                            <svg class="w-8 h-8 text-caue-cyan mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                            </svg>
+                            <span id="file-name-display" class="text-sm font-semibold text-slate-700 text-center">Clique para anexar seu currículo</span>
+                            <span class="text-xs text-slate-500 mt-1">Formatos aceitos: PDF, DOC, DOCX (Máx. 5MB)</span>
+                            <input id="resume-upload" type="file" accept=".pdf,.doc,.docx" class="hidden" required>
+                        </label>
+                    </div>
+
+                    <!-- LGPD Consentimento -->
+                    <div class="flex items-start gap-2.5">
+                        <input id="lgpd-consent" type="checkbox" required class="mt-1 w-4 h-4 rounded text-caue-cyan focus:ring-caue-cyan cursor-pointer">
+                        <label for="lgpd-consent" class="text-xs text-slate-600 leading-relaxed cursor-pointer">
+                            Concordo com o tratamento dos meus dados pessoais pela Cimento Cauê / InterCement para fins de recrutamento e seleção, em conformidade com a LGPD.
+                        </label>
+                    </div>
+
+                    <!-- Botões do Formulário -->
+                    <div class="pt-2 flex flex-col-reverse sm:flex-row justify-end gap-3">
+                        <button type="button" onclick="closeModal()" class="px-5 py-3 rounded-xl border border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-100 transition cursor-pointer">
+                            Cancelar
+                        </button>
+                        <button type="submit" class="px-7 py-3 rounded-xl bg-caue-cyan hover:bg-caue-cyanHover text-white font-bold text-sm shadow-md transition cursor-pointer">
+                            Enviar Candidatura
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Tela de Confirmação Visual Imediata (Oculta inicialmente) -->
+                <div id="application-success" class="hidden p-8 sm:p-10 text-center space-y-5">
+                    <div class="w-20 h-20 rounded-full bg-emerald-100 text-emerald-600 mx-auto flex items-center justify-center animate-bounce">
+                        <svg class="w-10 h-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <div class="space-y-2">
+                        <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold uppercase tracking-wider">Candidatura Registrada</span>
+                        <h4 class="text-2xl font-extrabold text-caue-dark">Recebemos seu currículo!</h4>
+                        <p id="success-message-detail" class="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+                            Obrigado por se candidatar. Nosso time de Atração de Talentos analisará seu perfil e entrará em contato em breve.
+                        </p>
+                    </div>
+                    <div class="bg-caue-concrete p-4 rounded-xl border border-slate-200 text-xs text-slate-600 max-w-sm mx-auto">
+                        Protocolo de inscrição: <strong id="protocol-number" class="text-caue-dark font-mono">#CAUE-2026-8841</strong>
+                    </div>
+                    <div class="pt-3">
+                        <button type="button" onclick="closeModal()" class="px-8 py-3 rounded-xl bg-caue-dark hover:bg-caue-cyan text-white font-bold text-sm transition cursor-pointer">
+                            Concluir e Voltar às Vagas
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= SCRIPTS DA APLICAÇÃO ================= -->
+    <script>
+        // Base de dados simulada de vagas da Cimento Cauê (Grupo InterCement)
+        const jobsData = [
+            {
+                id: 1,
+                title: "Operador(a) de Sala de Controle (Forno e Moagem)",
+                area: "Produção/Fábrica",
+                location: "Pedro Leopoldo - MG",
+                type: "Efetivo (CLT) • Turno",
+                posted: "Publicada há 2 dias",
+                description: "Operar remotamente os sistemas de britagem, moagem de cru, forno rotativo de clínquer e moagem de cimento, garantindo estabilidade térmica, qualidade do produto e eficiência energética.",
+                requirements: [
+                    "Curso Técnico completo em Química, Automação Industrial, Mineração ou Mecânica",
+                    "Experiência prévia em operação de processos contínuos industriais",
+                    "Disponibilidade para atuar em escala de revezamento de turnos"
+                ]
+            },
+            {
+                id: 2,
+                title: "Mecânico(a) de Manutenção Industrial Pleno",
+                area: "Manutenção",
+                location: "Santana do Paraíso - MG",
+                type: "Efetivo (CLT) • Presencial",
+                posted: "Publicada há 3 dias",
+                description: "Executar manutenções preventivas, corretivas e inspeções de rota em moinhos de bolas, redutores de grande porte, transportadores de correia e elevadores de canecas.",
+                requirements: [
+                    "Formação Técnica em Mecânica Industrial",
+                    "Leitura e interpretação de desenhos técnicos mecânicos e alinhamento a laser",
+                    "Conhecimento em normas de segurança NR-12, NR-33 e NR-35"
+                ]
+            },
+            {
+                id: 3,
+                title: "Engenheiro(a) de Processos Industriais",
+                area: "Engenharia",
+                location: "Cezarina - GO",
+                type: "Efetivo (CLT) • Presencial",
+                posted: "Publicada há 4 dias",
+                description: "Liderar projetos de otimização térmica dos fornos, aumento do índice de substituição de combustíveis fósseis (coprocessamento) e redução do fator clínquer.",
+                requirements: [
+                    "Superior completo em Engenharia Química, Engenharia de Produção ou Mecânica",
+                    "Experiência na indústria cimenteira, siderúrgica ou de mineração",
+                    "Domínio de ferramentas de análise de dados e balanço de massa/energia"
+                ]
+            },
+            {
+                id: 4,
+                title: "Analista de Logística e Expedição",
+                area: "Logística",
+                location: "Pedro Leopoldo - MG",
+                type: "Efetivo (CLT) • Presencial",
+                posted: "Publicada há 5 dias",
+                description: "Coordenar o fluxo diário de carregamento de cimento ensacado e a granel, gestão de janela de transportadoras, controle de indicadores de OTIF e atendimento ao cliente.",
+                requirements: [
+                    "Superior completo em Logística, Administração ou Engenharia",
+                    "Conhecimento avançado em Excel e módulos logísticos do SAP (SD/MM)",
+                    "Vivência em operações de pátio e expedição rodoviária"
+                ]
+            },
+            {
+                id: 5,
+                title: "Eletricista de Manutenção e Instrumentação",
+                area: "Manutenção",
+                location: "Cezarina - GO",
+                type: "Efetivo (CLT) • Presencial",
+                posted: "Publicada há 1 semana",
+                description: "Realizar manutenção em subestações de média/alta tensão, inversores de frequência, CLPs, balanças dosadoras e malhas de instrumentação industrial.",
+                requirements: [
+                    "Técnico em Eletrotécnica, Eletrônica ou Automação",
+                    "Certificação NR-10 e SEP atualizadas",
+                    "Experiência com redes industriais Profibus/Profinet"
+                ]
+            },
+            {
+                id: 6,
+                title: "Analista de Recursos Humanos (Business Partner)",
+                area: "Administrativo",
+                location: "Santana do Paraíso - MG",
+                type: "Efetivo (CLT) • Híbrido",
+                posted: "Publicada há 1 semana",
+                description: "Atuar como parceiro estratégico das lideranças da unidade fabril nos processos de recrutamento, treinamento técnico, clima organizacional e relações sindicais.",
+                requirements: [
+                    "Superior completo em Psicologia, Administração ou Gestão de RH",
+                    "Vivência como Business Partner em ambientes industriais",
+                    "Habilidade de comunicação e atuação próxima ao chão de fábrica"
+                ]
+            },
+            {
+                id: 7,
+                title: "Operador(a) de Ensacadeira e Paletização",
+                area: "Produção/Fábrica",
+                location: "Apiaí - SP",
+                type: "Efetivo (CLT) • Turno",
+                posted: "Publicada há 2 semanas",
+                description: "Operar equipamentos automatizados de ensacamento rotativo, paletização e expedição de cimento, assegurando a integridade das embalagens e organização da área.",
+                requirements: [
+                    "Ensino Médio completo (Técnico será um diferencial)",
+                    "Comprometimento rigoroso com procedimentos de segurança do trabalho",
+                    "Disponibilidade de horário para turnos"
+                ]
+            },
+            {
+                id: 8,
+                title: "Coordenador(a) de Planejamento e Suprimentos",
+                area: "Administrativo",
+                location: "São Paulo - SP",
+                type: "Efetivo (CLT) • Híbrido",
+                posted: "Publicada há 2 semanas",
+                description: "Gerenciar contratos estratégicos de insumos, matérias-primas alternativas e fretes dedicados para as unidades da Cimento Cauê no Sudeste e Centro-Oeste.",
+                requirements: [
+                    "Superior completo em Engenharia, Economia ou Administração",
+                    "Sólida experiência em compras industriais e negociação de contratos",
+                    "Inglês intermediário/avançado e SAP Ariba"
+                ]
+            }
+        ];
+
+        // Referências aos elementos do DOM
+        const jobsGrid = document.getElementById('jobs-grid');
+        const emptyState = document.getElementById('empty-state');
+        const jobsCounter = document.getElementById('jobs-counter');
+        const searchInput = document.getElementById('search-input');
+        const areaFilter = document.getElementById('area-filter');
+        const locationFilter = document.getElementById('location-filter');
+        const resetFiltersBtn = document.getElementById('reset-filters-btn');
+
+        // Modal Elements
+        const modal = document.getElementById('application-modal');
+        const applicationForm = document.getElementById('application-form');
+        const applicationSuccess = document.getElementById('application-success');
+        const jobSelect = document.getElementById('job-select');
+        const resumeUpload = document.getElementById('resume-upload');
+        const fileNameDisplay = document.getElementById('file-name-display');
+
+        // Popula o select de vagas dentro do modal
+        function populateJobSelect() {
+            jobSelect.innerHTML = '';
+            jobsData.forEach(job => {
+                const option = document.createElement('option');
+                option.value = `${job.title} (${job.location})`;
+                option.textContent = `${job.title} — ${job.location}`;
+                jobSelect.appendChild(option);
+            });
+            // Opção para Banco de Talentos
+            const talentOption = document.createElement('option');
+            talentOption.value = 'Banco de Talentos Geral - Cimento Cauê';
+            talentOption.textContent = 'Banco de Talentos Geral (Todas as Unidades)';
+            jobSelect.appendChild(talentOption);
+        }
+
+        // Renderiza os cards de vagas na tela
+        function renderJobs(jobsList) {
+            jobsGrid.innerHTML = '';
+
+            // Atualiza contador
+            const count = jobsList.length;
+            jobsCounter.textContent = count === 1 ? '1 vaga disponível' : `${count} vagas disponíveis`;
+
+            if (count === 0) {
+                jobsGrid.classList.add('hidden');
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            jobsGrid.classList.remove('hidden');
+            emptyState.classList.add('hidden');
+
+            jobsList.forEach(job => {
+                const card = document.createElement('article');
+                card.className = 'bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-caue-cyan/50 transition-all duration-300 flex flex-col justify-between group';
+
+                const requirementsHtml = job.requirements.map(req => `
+                    <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+                        <span class="text-caue-cyan font-bold mt-0.5">•</span>
+                        <span>${req}</span>
+                    </li>
+                `).join('');
+
+                card.innerHTML = `
+                    <div>
+                        <!-- Badges Superiores -->
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-caue-dark/10 text-caue-dark">
+                                ${job.area}
+                            </span>
+                            <span class="text-xs font-medium text-slate-400">${job.posted}</span>
+                        </div>
+
+                        <!-- Título da Vaga -->
+                        <h3 class="text-lg sm:text-xl font-extrabold text-caue-dark group-hover:text-caue-cyan transition-colors">
+                            ${job.title}
+                        </h3>
+
+                        <!-- Metadados Local e Contrato -->
+                        <div class="flex flex-wrap items-center gap-4 mt-3 text-xs sm:text-sm font-medium text-slate-600">
+                            <div class="flex items-center gap-1.5">
+                                <svg class="w-4 h-4 text-caue-cyan shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                                <span>${job.location}</span>
+                            </div>
+                            <div class="flex items-center gap-1.5">
+                                <svg class="w-4 h-4 text-slate-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                                <span>${job.type}</span>
+                            </div>
+                        </div>
+
+                        <!-- Descrição Resumida -->
+                        <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+                            ${job.description}
+                        </p>
+
+                        <!-- Requisitos -->
+                        <div class="mt-5 pt-4 border-t border-slate-100">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Principais Requisitos:</h4>
+                            <ul class="space-y-1.5">
+                                ${requirementsHtml}
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Rodapé do Card com Ação -->
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-4">
+                        <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg">
+                            Também para PcD
+                        </span>
+                        <button type="button" onclick="openModal('${job.title} (${job.location})')"
+                            class="px-5 py-2.5 rounded-xl bg-caue-dark hover:bg-caue-cyan text-white font-bold text-sm shadow-sm transition-colors duration-200 flex items-center gap-2 cursor-pointer">
+                            <span>Candidatar-se</span>
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                            </svg>
+                        </button>
+                    </div>
+                `;
+
+                jobsGrid.appendChild(card);
+            });
+        }
+
+        // Função de Filtragem Combinada
+        function filterJobs() {
+            const searchTerm = searchInput.value.toLowerCase().trim();
+            const selectedArea = areaFilter.value;
+            const selectedLocation = locationFilter.value;
+
+            const filtered = jobsData.filter(job => {
+                const matchesSearch = 
+                    job.title.toLowerCase().includes(searchTerm) ||
+                    job.description.toLowerCase().includes(searchTerm) ||
+                    job.area.toLowerCase().includes(searchTerm) ||
+                    job.location.toLowerCase().includes(searchTerm) ||
+                    job.requirements.some(r => r.toLowerCase().includes(searchTerm));
+
+                const matchesArea = selectedArea === 'all' || job.area === selectedArea;
+                const matchesLocation = selectedLocation === 'all' || job.location === selectedLocation;
+
+                return matchesSearch && matchesArea && matchesLocation;
+            });
+
+            renderJobs(filtered);
+        }
+
+        // Reseta todos os filtros
+        function resetFilters() {
+            searchInput.value = '';
+            areaFilter.value = 'all';
+            locationFilter.value = 'all';
+            renderJobs(jobsData);
+        }
+
+        // Event Listeners dos Filtros
+        searchInput.addEventListener('input', filterJobs);
+        areaFilter.addEventListener('change', filterJobs);
+        locationFilter.addEventListener('change', filterJobs);
+        resetFiltersBtn.addEventListener('click', resetFilters);
+
+        // Controle do Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIconOpen = document.getElementById('menu-icon-open');
+        const menuIconClose = document.getElementById('menu-icon-close');
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+            menuIconOpen.classList.toggle('hidden');
+            menuIconClose.classList.toggle('hidden');
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                if (!mobileMenu.classList.contains('hidden')) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+
+        // Controle do Modal de Candidatura
+        function openModal(jobTitleWithLocation = null) {
+            // Reseta estado visual para o formulário
+            applicationForm.reset();
+            fileNameDisplay.textContent = 'Clique para anexar seu currículo';
+            fileNameDisplay.classList.remove('text-caue-cyan');
+            applicationForm.classList.remove('hidden');
+            applicationSuccess.classList.add('hidden');
+
+            if (jobTitleWithLocation) {
+                jobSelect.value = jobTitleWithLocation;
+            } else {
+                jobSelect.value = 'Banco de Talentos Geral - Cimento Cauê';
+            }
+
+            modal.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        // Fechar modal com tecla ESC
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                closeModal();
+            }
+        });
+
+        // Feedback visual do arquivo selecionado no upload simulado
+        resumeUpload.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files.length > 0) {
+                const file = e.target.files[0];
+                fileNameDisplay.textContent = `Arquivo selecionado: ${file.name}`;
+                fileNameDisplay.classList.add('text-caue-cyan');
+            } else {
+                fileNameDisplay.textContent = 'Clique para anexar seu currículo';
+                fileNameDisplay.classList.remove('text-caue-cyan');
+            }
+        });
+
+        // Submissão do formulário com confirmação visual imediata
+        applicationForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const candidateName = document.getElementById('candidate-name').value.trim();
+            const selectedJob = jobSelect.value;
+            const randomProtocol = Math.floor(1000 + Math.random() * 9000);
+
+            document.getElementById('protocol-number').textContent = `#CAUE-2026-${randomProtocol}`;
+            document.getElementById('success-message-detail').innerHTML = `
+                Olá, <strong>${candidateName}</strong>! Sua candidatura para a vaga <strong>${selectedJob}</strong> foi recebida com sucesso. Nosso time de Atração de Talentos analisará seu currículo e entrará em contato em breve.
+            `;
+
+            applicationForm.classList.add('hidden');
+            applicationSuccess.classList.remove('hidden');
+        });
+
+        // Inicialização ao carregar a página
+        document.addEventListener('DOMContentLoaded', () => {
+            populateJobSelect();
+            renderJobs(jobsData);
+        });
+    </script>
+</body>
+</html>
